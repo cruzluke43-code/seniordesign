@@ -12,34 +12,22 @@ Team: Simon Adille, Luke Cruz, Charlotte Manolo, Alexandra Xu.
 seniordesign/
 ├── Assets/
 │   └── _Project/
-│       ├── Scenes/            # Luke: ARMain scene, integrated builds
-│       ├── Prefabs/           # Shared: each person owns their own prefabs (Luke owns ScenarioRoot)
-│       ├── Materials/         # Alexandra: materials and shaders for coverage visuals
-│       ├── Models/            # Alexandra: warehouse and sprinkler models (.fbx, Git LFS)
-│       ├── UI/                # Simon: training screens, feedback panels
+│       ├── Scenes/          # Unity scenes
+│       ├── Prefabs/         # ScenarioRoot, sprinkler heads, UI prefabs
+│       ├── Materials/
+│       ├── Models/          # Blender exports (.fbx, tracked with Git LFS)
+│       ├── UI/
 │       └── Scripts/
 │           ├── AR/            # Luke: tracking, placement, anchoring, interaction
 │           ├── Scenario/      # Charlotte: scenario data, conditions, reference responses
 │           ├── Assessment/    # Simon: training screens, feedback, scoring
 │           └── Visualization/ # Alexandra: coverage effects, overlap, obstruction visuals
-├── Packages/                  # Luke: package changes go through Luke (affects everyone)
-├── ProjectSettings/           # Luke: build, XR, and player settings
-├── docs/                      # Shared: setup notes, test logs, reports
-├── .gitignore                 # Luke
-└── .gitattributes             # Luke: Git LFS rules for large assets
+├── Packages/                # created by Unity
+├── ProjectSettings/         # created by Unity
+├── docs/                    # setup notes, test logs, reports
+├── .gitignore
+└── .gitattributes           # Git LFS rules for large assets
 ```
-
-## Folder owners
-
-| Person | Owns |
-| --- | --- |
-| Luke Cruz | `Scripts/AR/`, `Scenes/`, `ScenarioRoot` prefab, `Packages/`, `ProjectSettings/`, repo setup |
-| Charlotte Manolo | `Scripts/Scenario/` |
-| Simon Adille | `Scripts/Assessment/`, `UI/` |
-| Alexandra Xu | `Scripts/Visualization/`, `Models/`, `Materials/` |
-| Everyone | `Prefabs/` (your own prefabs), `docs/` |
-
-The owner reviews pull requests that change their folders. Ask the owner before editing files in someone else's folder.
 
 ## Getting started
 1. Install Git LFS once: `git lfs install`
